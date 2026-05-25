@@ -147,8 +147,8 @@ export const Contact = () => {
                   Email
                 </label>
                 <input
-                  id="azhigacerpenaflorida@gmail.com"
-                  type="azhigacerpenaflorida@gmail.com"
+                  id="email"
+                  type="email"
                   required
                   placeholder="azhigacerpenaflorida@gmail.com"
                   value={formData.email}
