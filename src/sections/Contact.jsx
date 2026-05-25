@@ -150,7 +150,7 @@ export const Contact = () => {
                   id="email"
                   type="email"
                   required
-                  placeholder="azhigacerpenaflorida@gmail.com"
+                  placeholder="example@gmail.com"
                   value={formData.email}
                   onChange={(e) =>
                     setFormData({ ...formData, email: e.target.value })
